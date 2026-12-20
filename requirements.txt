@@ -1,0 +1,8 @@
+pyaudiowpatch
+numpy
+scipy
+keyboard
+pystray
+Pillow
+pyinstaller
+

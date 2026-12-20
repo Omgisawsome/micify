@@ -1,0 +1,24 @@
+# PyInstaller output
+build/
+dist/
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local settings and editor files
+.vscode/
+.idea/
+*.log
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
